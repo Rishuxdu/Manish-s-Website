@@ -26,7 +26,7 @@ export default function Navbar() {
 
           {/* Phone */}
           <a
-            href={`tel:+${phoneNumber}`}
+            href={`tel:${phoneNumber}`}
             className="flex items-center justify-center
                        w-8 h-8 sm:w-auto sm:h-auto
                        rounded-full sm:rounded-none
